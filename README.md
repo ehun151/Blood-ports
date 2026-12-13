@@ -30,3 +30,9 @@ bnodes 的港口插件：港口传送与管理、GUI、squaremap 地图标记。
 - 权限：`ports`、`portsadmin`
 
 港口存档路径由配置项 `dirSave` 控制，默认 `plugins/ports`。
+
+## 许可证
+
+本项目采用 [GNU Affero General Public License v3.0](./LICENSE)（AGPL-3.0）许可。
+
+Copyright (C) 2026 ehun151
