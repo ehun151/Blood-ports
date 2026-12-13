@@ -33,6 +33,6 @@ bnodes 的港口插件：港口传送与管理、GUI、squaremap 地图标记。
 
 ## 许可证
 
-本项目采用 [GNU Affero General Public License v3.0](./LICENSE)（AGPL-3.0）许可。
+本项目采用 [GNU General Public License v3.0](./LICENSE)（GPL-3.0）许可。
 
 Copyright (C) 2026 ehun151
