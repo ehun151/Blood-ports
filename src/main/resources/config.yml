@@ -1,0 +1,46 @@
+# ===========================================
+# 港口引擎配置
+# ===========================================
+# dynmap 输出路径
+pathDynmap: "plugins/dynmap/web/nodes"
+
+# 海平面高度（港口传送落点高度）
+seaLevel: 40.0
+
+# 玩家距离港口多近才能传送
+maxDistanceFromPortToWarp: 8.0
+
+# 传送到港口所需时间（秒）
+baseWarpTime: 5.0
+
+# 不坐船时的传送时间倍率
+notInShipMultiplier: 2.0
+
+# 是否允许不坐船传送
+allowWarpWithoutBoat: false
+
+# 港口周围禁止建造的距离
+noBuildDistance: 6
+
+# 默认费用材料与各关系费用
+defaultCostMaterial: GOLD_INGOT
+defaultCostAlly: 0
+defaultCostNeutral: 1
+defaultCostEnemy: 3
+
+# 玩家可设置的最高传送费用
+maxCost: 64
+
+# 港口传送信标柱
+beaconPillarMaterial: BEDROCK
+beaconPillarHeight: 20
+beaconPillarStartY: 30
+beaconLightMaterial: BEACON
+beaconLightHeight: 1
+
+# 检查是否需要存档的周期（tick）
+checkSavePeriod: 1200
+
+# 存档路径
+dirSave: "plugins/ports"
+pathSave: "save.json"

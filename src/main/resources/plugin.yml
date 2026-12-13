@@ -1,0 +1,24 @@
+main: phonon.ports.PortPlugin
+name: bports
+version: ${version}
+api-version: '1.16'
+depend: [bnodes]
+softdepend: [kotlin, squaremap]
+commands:
+  port:
+    description: 港口传送
+    aliases: []
+    permission: ports
+    usage: /port help
+  portadmin:
+    description: 港口管理
+    aliases: []
+    permission: portsadmin
+    usage: /portadmin help
+permissions:
+  ports:
+    description: 允许使用港口传送指令
+    default: op
+  portsadmin:
+    description: 允许使用港口管理指令
+    default: op

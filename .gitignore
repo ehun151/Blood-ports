@@ -1,0 +1,23 @@
+# Gradle
+.gradle
+build
+.kotlin
+out
+
+# IDE
+.idea
+.vscode
+*.iml
+
+# Local third-party jars (place bnodes.jar into lib/ before building)
+lib/
+
+# Compiled artifacts
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Runtime data and logs
+plugins/
+logs/
+*.log

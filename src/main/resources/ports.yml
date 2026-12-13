@@ -1,0 +1,52 @@
+# ===========================================
+# 港口列表配置
+# 文件内为示例配置
+# ===========================================
+
+# 港口分组
+groups:
+  - west
+  - east
+
+# =============================
+# 港口
+# =============================
+# 可用字段：
+# 港口名:
+#   x: 420
+#   z: 69
+#   group: [分组1, 分组2]            # 可填单个或列表
+#   public: true                    # 可选，默认 true
+#   costMaterial: MATERIAL_NAME     # 可选
+#   costAlly: 0
+#   costNeutral: 1
+#   costEnemy: 3
+#   warpTimeModifier: 4.0           # 在基础传送时间上增加/减少的秒数，可为负数
+
+ports:
+  # 有主港口
+  suez:
+    x: 30
+    z: -10
+    group: [west, east]
+    public: false
+
+  capetown:
+    x: -140
+    z: 140
+    group: [west, east]
+    public: false
+    warpTimeModifier: 5.0
+
+  # 公共港口
+  north:
+    x: -240
+    z: -340
+    group: west
+    public: true
+  
+  comfy:
+    x: -380
+    z: 120
+    group: east
+    public: true
